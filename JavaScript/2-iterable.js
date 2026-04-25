@@ -8,9 +8,9 @@ const iterable = {
           value: 'value',
           done: false,
         };
-      }
+      },
     };
-  }
+  },
 };
 
 const iterator = iterable[Symbol.iterator]();

@@ -6,7 +6,7 @@ const iterator = {
       value: 'value',
       done: false,
     };
-  }
+  },
 };
 
 const item1 = iterator.next();
