@@ -1,2 +1,3 @@
-# DbC
-Programming by contract, Design by contract (DbC), Contract-based Programming
+# Programming by contract
+
+> Design by contract (DbC), Contract-based Programming
