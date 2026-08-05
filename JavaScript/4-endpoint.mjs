@@ -21,5 +21,5 @@
 
 try {
   const res = await api.example.compare({ a: 1, b: 2 });
-} catch () {
+} catch {
 }
